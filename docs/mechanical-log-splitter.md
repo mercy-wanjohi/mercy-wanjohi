@@ -53,6 +53,7 @@ m1 = (2*25)/(30-25) = 10 kg
    **Demand List**
    
 All parts apart from the fasteners and wooden planks were made of S355JR structural steel, sourced from the manufacturing lab.
+
 | Component                                       | Dimensions                                                      | 
 |-------------------------------------------------|-----------------------------------------------------------------|
 | Floor                                           | 1250 (length) x 250 (width) x 8 (depth)                         |  
@@ -67,6 +68,7 @@ All parts apart from the fasteners and wooden planks were made of S355JR structu
 | 2 support planks                                | 580 (length) x 45 (width) x 45 (depth)                          |
 | 4 hexagon head flange wood screws               | DIN 6928 ST8 x 32 – C 8 (screw diameter) x 32 (length), grade C |
 | 4 plain washers                                 | ISO 7089 Grade A M12                                            |
+
 <figure markdown="span">
   ![3d model](docs/assets/Picture4.png){ width="500" }
   
