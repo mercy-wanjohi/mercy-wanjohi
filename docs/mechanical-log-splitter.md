@@ -1,15 +1,12 @@
 # Mechanical Log Splitter
-<div class="grid cards" markdown>
 
-   **Idea Creation**
+## Idea Creation
    
 The task was to design and build a log splitter that would be tested on real wood and it had to be manually driven.
 
 This was a group project worked on by five students including myself. We each came up with several designs, using already
 completed ones from the internet as inspiration. 
 The final design we chose was inspired by the Logosol Log Splitter.
-
-</div>
 
 <figure markdown="span">
   ![sketch](docs/assets/Picture1.png){ width="500" }
