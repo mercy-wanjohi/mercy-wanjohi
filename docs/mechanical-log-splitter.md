@@ -2,21 +2,19 @@
 
 ## Idea Creation
    
-The task was to design and build a log splitter that would be tested on real wood and it had to be manually driven.
+The task was to design and build a log splitter that would be tested on real wood, and it had to be manually driven.
 
 This was a group project worked on by five students including myself. We each came up with several designs, using already
 completed ones from the internet as inspiration. 
 The final design we chose was inspired by the Logosol Log Splitter.
 
 <figure markdown="span">
-  ![sketch](docs/assets/Picture1.png){ width="500" }
+  ![sketch](assets/Picture1.png){ width="500" }
   
   <figcaption>One of the first sketches</figcaption>
 </figure>
 
-<div class="grid cards" markdown>
-
-   **Technical Calculations**
+## Technical Calculations
    
 We obtained a value for amount of force required to split a spruce log of diameter 30 cm using the Janka wood hardness chart and a general log splitter tonnage rating table (logsplitterplans.com),
 117,679.8 N.
@@ -37,17 +35,14 @@ Divide this by 10 (example of number of strikes).
 This gives us 10.9 kg for the striking weight.
 
 We can also use the conservation of momentum formula to find the mass.
-m1v1+m2v2 = v2'(m1+m2)
+
+m1v1 + m2v2 = v2(m1+m2)
 
 We are looking for m1 and we have m2 (mass of cutting edge and slider), v2 = 0 m/s, v1 = 30 m/s and v2 final = 25 m/s.
 
 m1 = (2*25)/(30-25) = 10 kg
 
-</div>
-
-<div class="grid cards" markdown>
-
-   **Demand List**
+## Demand List
    
 All parts apart from the fasteners and wooden planks were made of S355JR structural steel, sourced from the manufacturing lab.
 
@@ -73,9 +68,7 @@ All parts apart from the fasteners and wooden planks were made of S355JR structu
 </figure>
 </div>
 
-<div class="grid cards" markdown>
-
-   **Manufacturing Processes**
+## Manufacturing Processes
 
 <figure markdown="span">
   ![original assembly](docs/assets/Picture2.png){ width="500" }
@@ -93,13 +86,8 @@ Using a plasma cutter, we cut all the 5 mm sheets, a semiautomatic bandsaw was u
 Manufacturing was completed in 4- 4 hour sessions in the laboratory, including making edits to the technical drawings as instructed by lecturers and lab technicians.
 
 Parts, sub-assemblies and the assembly models and technical drawings were stored in Koulutus PDM which allowed different team members to access and edit any of the above.
-</div>
 
-<div class="grid cards" markdown>
-
-<div class="grid cards" markdown>
-
-   **Problems we encountered and their solutions**
+## Problems we encountered and their solutions
    
 The first steel piece we selected to make rod 1 was too hard, therefore difficult to machine to create threads so we selected a different rod that was machinable. During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. We overcame this by adding washers into the cavity in the slider to support it from below.
 
@@ -108,12 +96,7 @@ The first steel piece we selected to make rod 1 was too hard, therefore difficul
   
   <figcaption>Deformed slider due to forces greater than the yield strength of the metal</figcaption>
 </figure>
-</div>
 
-<div class="grid cards" markdown>
-
-
-   **Learning Reflections**
+## Learning Reflections
    
- During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. For future considerations, the tensile strength of parts carrying heavy loads should be accounted for.
-</div>
+During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. For future considerations, the tensile strength of parts carrying heavy loads should be accounted for.
