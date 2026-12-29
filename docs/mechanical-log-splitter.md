@@ -9,12 +9,13 @@ This was a group project worked on by five students including myself. We each ca
 completed ones from the internet as inspiration. 
 The final design we chose was inspired by the Logosol Log Splitter.
 
+</div>
+
 <figure markdown="span">
   ![sketch](docs/assets/Picture1.png){ width="500" }
   
   <figcaption>One of the first sketches</figcaption>
 </figure>
-</div>
 
 <div class="grid cards" markdown>
 
