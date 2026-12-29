@@ -1,37 +1,50 @@
 # Mechanical Log Splitter
 <div class="grid cards" markdown>
 
--   **Idea Creation**
+   **Idea Creation**
+   
 The task was to design and build a log splitter that would be tested on real wood and it had to be manually driven.
+
 This was a group project worked on by five students including myself. We each came up with several designs, using already
-completed ones as inspiration. The final design we chose was inspired by the Logosol Log Splitter.
+completed ones from the internet as inspiration. 
+The final design we chose was inspired by the Logosol Log Splitter.
 </div>
 
 <div class="grid cards" markdown>
 
--   **Technical Calcultions**
+   **Technical Calculations**
+   
 We obtained a value for amount of force required to split a spruce log of diameter 30 cm using the Janka wood hardness chart and a general log splitter tonnage rating table (logsplitterplans.com),
 117,679.8 N.
+
 To calculate the energy required to completely split a 30 cm long log,
+
 Work done = force x distance
 117,679.8 x 30/100 = 35303.9 J.
+
 Using the mechanical energy (ME) formula and a speed estimate (25 m/s) we can get how much the striking weight needs to weigh to produce a force large enough to split the wood.
+
 ME = 1/2*m*v^2+m*g*h
-½ x m x 25^2+m*9.81*915/1000 = 35303.9
+½ x m x 25^2+m*9.81*915/1000 = 35303.9 J
+
 Total mass = 109.8 kg
+
 Divide this by 10 (example of number of strikes).
 This gives us 10.9 kg for the striking weight.
+
 We can also use the conservation of momentum formula to find the mass.
-m1v1+m2v2=v2'(m1+m2)
+m1v1+m2v2 = v2'(m1+m2)
+
 We are looking for m1 and we have m2 (mass of cutting edge and slider), v2 = 0 m/s, v1 = 30 m/s and v2 final = 25 m/s.
-m1=(2*25)/(30-25)
-m1=10 kg
+
+m1 = (2*25)/(30-25) = 10 kg
 
 </div>
 
 <div class="grid cards" markdown>
 
--   **Demand List**
+   **Demand List**
+   
 All parts apart from the fasteners and wooden planks were made of S355JR structural steel, sourced from the manufacturing lab.
 | Component                                       | Dimensions                                                      | 
 |-------------------------------------------------|-----------------------------------------------------------------|
@@ -51,13 +64,18 @@ All parts apart from the fasteners and wooden planks were made of S355JR structu
 
 <div class="grid cards" markdown>
 
--   **Manufacturing Processes**
-Using a plasma cutter, we cut all the 5 mm sheets, a semiautomatic bandsaw was used to cut the tubes and cylinders, manual threading, a head drill press machine for drilling 20 mm diameter holes and a lathe for milling deeper holes and chamfering the hammer. Manufacturing was completed in 4- 4 hour sessions in the laboratory, including making edits to the technical drawings as instructed by lecturers and lab technicians.
+   **Manufacturing Processes**
+   
+Using a plasma cutter, we cut all the 5 mm sheets, a semiautomatic bandsaw was used to cut the tubes and cylinders, manual threading, a head drill press machine for drilling 20 mm diameter holes and a lathe for milling deeper holes and chamfering the hammer. 
+
+Manufacturing was completed in 4- 4 hour sessions in the laboratory, including making edits to the technical drawings as instructed by lecturers and lab technicians.
+
 Parts, sub-assemblies and the assembly models and technical drawings were stored in Koulutus PDM which allowed different team members to access and edit any of the above.
 </div>
 
 <div class="grid cards" markdown>
 
--   **Learning Reflections**
+   **Learning Reflections**
+   
  During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. For future considerations, the tensile strength of parts carrying heavy loads should be accounted for.
 </div>
