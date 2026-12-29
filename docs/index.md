@@ -8,7 +8,7 @@ in 3d modelling, technical drawing, machine part design and automation technolog
 
 <div class="grid cards" markdown>
 
--   **01 · Mechanical log-splitter**
+-   **01 · Mechanical Log Splitter**
 
     Completed
 
