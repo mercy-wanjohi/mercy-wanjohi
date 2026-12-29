@@ -2,7 +2,7 @@
 **Mechanical Engineering 3rd Year | Savonia University of Applied Sciences**
 
 Welcome to my engineering portfolio. Here you will find my projects, through which I have developed my skills
-in 3d modelling, technical drawing, machine part design and automation technologies (hydraulics and PLC pogramming).
+in 3D modelling, technical drawing and machine part design. I am particularly interested in automation technology and have designed and simulated a hydraulic system for a log splitter and a waste sorting system with PLC programming.
 
 ## School projects
 
