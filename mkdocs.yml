@@ -2,6 +2,10 @@ site_name: Mercy Wanjohi - Engineering Portfolio
 site_url: https://mercy-wanjohi.github.io/
 theme:
   name: material
+  palette:
+    scheme: dark
+    primary: black
+    accent: grey
   features:
     - navigation.instant
     - navigation.top
