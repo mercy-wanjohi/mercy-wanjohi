@@ -15,3 +15,13 @@ in 3D modelling, technical drawing and machine part design. I am particularly in
     [View project](mechanical-log-splitter.md)
 
 </div>
+
+<div class="grid cards" markdown>
+
+-   **02 · RC Excavator Hydraulic Pulley Lift Mechanism**
+
+    Completed
+
+    [View project](rc-excavator-hydraulic-pulley-lift-mechanism.md)
+
+</div>
