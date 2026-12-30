@@ -20,13 +20,14 @@ We obtained a value for amount of force required to split a spruce log of diamet
 
 To calculate the energy required to completely split a 30 cm long log,
 
-Work done = force x distance
-117,679.8 x 30/100 = 35303.9 J.
+work done = force x distance.
+
+117,679.8 N x (30 cm / 100 cm/m) = 35303.9 J
 
 Using the mechanical energy (ME) formula and a speed estimate (25 m/s) we can get how much the striking weight needs to weigh to produce a force large enough to split the wood.
 
 ME = 1/2*m*v^2+m*g*h
-½ x m x 25^2+m*9.81*915/1000 = 35303.9 J
+(½ * m * (25 m/s^2)^2) + (m * 9.81 m/s^2 * (915 mm / 1000 mm/m)) = 35303.9 J
 
 Total mass = 109.8 kg
 
@@ -39,7 +40,7 @@ m1v1 + m2v2 = v2(m1+m2)
 
 We are looking for m1 and we have m2 (mass of cutting edge and slider), v2 = 0 m/s, v1 = 30 m/s and v2 final = 25 m/s.
 
-m1 = (2*25)/(30-25) = 10 kg
+m1 = (2.0 kg * 25 m/s^2) / (30 m/s^2 - 25 m/s^2) = 10 kg
 
 ## Demand List
    
@@ -61,7 +62,7 @@ All parts apart from the fasteners and wooden planks were made of S355JR structu
 | 4 plain washers                                 | ISO 7089 Grade A M12                                            |
 
 <figure markdown="span">
-  ![3d model](assets/Picture4.png){ width="500" }
+  ![3d model](assets/Picture4.jpg){ width="500" }
   <figcaption>3D model of Log Splitter design</figcaption>
 </figure>
 
@@ -84,11 +85,11 @@ Parts, sub-assemblies and the assembly models and technical drawings were stored
 
 ## Problems we encountered and their solutions
    
-The first steel piece we selected to make rod 1 was too hard, therefore difficult to machine to create threads so we selected a different rod that was machinable. During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. We overcame this by adding washers into the cavity in the slider to support it from below.
+The first steel piece we selected to make rod 1 was too hard, therefore difficult to machine threads so we selected a different rod that was machinable. During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. We overcame this by adding washers into the cavity in the slider to support it from below.
 
 <figure markdown="span">
-  ![Bent slider](assets/Picture6.png){ width="500" }
-  <figcaption>Deformed slider due to forces greater than the yield strength of the metal</figcaption>
+  ![Bent slider](assets/Picture6.jpg){ width="500" }
+  <figcaption>Deformed slider due to stresses greater than the yield strength of the metal</figcaption>
 </figure>
 
 ## Learning Reflections
