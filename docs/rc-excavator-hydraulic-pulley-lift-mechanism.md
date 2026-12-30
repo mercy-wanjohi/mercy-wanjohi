@@ -12,7 +12,7 @@ A pulley is a simple device that works by reducing the amount of force required 
 Ideally, by the stroke of a hydraulic cylinder x mm actuating a pulley system with n rope segments, we would attain a vertical displacement of d = n * x.
 
 <figure markdown="span">
-  ![sketch](assets/Picture7.png){ width="500" }
+  ![sketch](assets/Picture7.png){ width="300" }
   <figcaption>Force distribution in a pulley system</figcaption>
 </figure>
 
@@ -36,7 +36,7 @@ When the cylinder extends, it increases the distance between the two plates. As 
 Because the rope passes multiple times between the plates, these small lengths increase altogether. This creates a motion multiplication effect, where 24 mm cylinder stroke produces over 200 mm movement at the gripper after structural losses.
 
 <video controls width="100%">
-  <source src="assets/Media1.mp4" type="video/mp4">
+  <source src="docs/assets/Media1.mp4" type="video/mp4">
 </video>
 
 ## Problems we encountered and their solutions
@@ -56,8 +56,8 @@ Since our mechanism depended upon the hydraulic force being transmitted as preci
 Solution: A linear bearing was used to slide the plate, minimizing frictional and bending losses.
 
 <figure markdown="span">
-  ![sketch](assets/Picture8.jpg){ width="500" }
-  ![sketch](assets/Picture9.jpg){ width="500" }
+  ![sketch](assets/Picture8.jpg){ width="300" }
+  ![sketch](assets/Picture9.jpg){ width="300" }
   <figcaption>Visible rope deformation</figcaption>
 </figure>
 
