@@ -9,7 +9,7 @@ completed ones from the internet as inspiration.
 The final design we chose was inspired by the Logosol Log Splitter.
 
 <figure>
-  ![sketch](assets/Picture1.png){ width="300" }
+  ![sketch](assets/Picture1.png){ width="500" }
   <figcaption>One of the first sketches</figcaption>
 </figure>
 
