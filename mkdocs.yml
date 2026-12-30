@@ -2,9 +2,16 @@ site_name: Mercy Wanjohi - Engineering Portfolio
 site_url: https://mercy-wanjohi.github.io/
 theme:
   name: material
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
   features:
     - navigation.instant
     - navigation.top
 markdown_extensions:
   - attr_list
   - md_in_html
+
+extra_css:
+  - stylesheets/extra.css
