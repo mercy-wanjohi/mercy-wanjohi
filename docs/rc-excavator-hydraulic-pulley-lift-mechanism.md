@@ -28,6 +28,7 @@ Because the rope passes multiple times between the plates, these small lengths i
 ## Problems we encountered and their solutions
 
 **Rope selection**
+
 Different kinds of rope and wire that we tested presented different challenges. Monofilament fish-ing line stretched when pulled apart, thus losing energy and leading to less precise force transfer. Moreover, it resisted bending, which paired poorly with our small radius pulleys and resulted in the line moving out of the pulley grooves. 
 
 We then tried polyester rope, however, static friction caused by the contact between the rope and the pulley surface necessitated high forces to initiate pulley motion. 
@@ -35,6 +36,7 @@ We then tried polyester rope, however, static friction caused by the contact bet
 Solution: Knitting yarn —  strong and flexible enough for small-radius pulleys, although still suffered deformation.
 
 **Mechanical losses**
+
 Since our mechanism depended upon the hydraulic force being transmitted as precisely as possible, we had to ensure that moving parts were fastened tightly and could not otherwise bend or rotate thus causing the system to lose efficiency. This includes preventing frictional losses by applying oil lubricant between the bearing and aluminium rod. 
 
 Solution: A linear bearing was used to slide the plate, minimizing frictional and bending losses.
