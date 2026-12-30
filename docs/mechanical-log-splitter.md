@@ -95,3 +95,6 @@ The first steel piece we selected to make rod 1 was too hard, therefore difficul
 ## Learning Reflections
    
 During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. For future considerations, the tensile strength of parts carrying heavy loads should be accounted for.
+
+We successfully split upto 70 cm diameter logs with 1-3 strikes. 
+<br>
