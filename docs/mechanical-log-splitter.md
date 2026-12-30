@@ -8,9 +8,8 @@ This was a group project worked on by five students including myself. We each ca
 completed ones from the internet as inspiration. 
 The final design we chose was inspired by the Logosol Log Splitter.
 
-<figure markdown="span">
-  ![sketch](assets/Picture1.png){ width="500" }
-  
+<figure>
+  ![sketch](assets/Picture1.png){ width="300" }
   <figcaption>One of the first sketches</figcaption>
 </figure>
 
@@ -61,23 +60,19 @@ All parts apart from the fasteners and wooden planks were made of S355JR structu
 | 4 hexagon head flange wood screws               | DIN 6928 ST8 x 32 – C 8 (screw diameter) x 32 (length), grade C |
 | 4 plain washers                                 | ISO 7089 Grade A M12                                            |
 
-<figure markdown="span">
-  ![3d model](assets/Picture4.png){ width="500" }
-  
+<figure>
+  ![3d model](assets/Picture4.png){ width="300" }
   <figcaption>3D model of Log Splitter design</figcaption>
 </figure>
-</div>
 
 ## Manufacturing Processes
 
-<figure markdown="span">
-  ![original assembly](assets/Picture2.png){ width="500" }
-  
+<figure>
+  ![original assembly](assets/Picture2.png){ width="300" }
   <figcaption>Initial assembly drawing</figcaption>
 </figure>
-<figure markdown="span">
-  ![final assembly](assets/Picture3.png){ width="500" }
-  
+<figure>
+  ![final assembly](assets/Picture3.png){ width="300" }
   <figcaption>Final assembly drawing to match the availability of scrap steel in the lab </figcaption>
 </figure>
    
@@ -91,9 +86,8 @@ Parts, sub-assemblies and the assembly models and technical drawings were stored
    
 The first steel piece we selected to make rod 1 was too hard, therefore difficult to machine to create threads so we selected a different rod that was machinable. During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. We overcame this by adding washers into the cavity in the slider to support it from below.
 
-<figure markdown="span">
-  ![Bent slider](assets/Picture6.png){ width="500" }
-  
+<figure>
+  ![Bent slider](assets/Picture6.png){ width="300" }
   <figcaption>Deformed slider due to forces greater than the yield strength of the metal</figcaption>
 </figure>
 
