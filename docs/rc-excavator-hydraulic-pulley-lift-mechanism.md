@@ -36,7 +36,7 @@ When the cylinder extends, it increases the distance between the two plates. As 
 Because the rope passes multiple times between the plates, these small lengths increase altogether. This creates a motion multiplication effect, where 24 mm cylinder stroke produces over 200 mm movement at the gripper after structural losses.
 
 <video controls width="100%">
-  <source src="docs/assets/Media1.mp4" type="video/mp4">
+  <source src="../assets/Media1.mp4" type="video/mp4">
 </video>
 
 ## Problems we encountered and their solutions
