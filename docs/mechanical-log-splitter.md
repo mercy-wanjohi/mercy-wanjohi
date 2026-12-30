@@ -62,7 +62,7 @@ All parts apart from the fasteners and wooden planks were made of S355JR structu
 | 4 plain washers                                 | ISO 7089 Grade A M12                                            |
 
 <figure markdown="span">
-  ![3d model](assets/Picture4.jpg){ width="500" }
+  ![3d model](assets/Picture4.jpg){ width="300" }
   <figcaption>3D model of Log Splitter design</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ Parts, sub-assemblies and the assembly models and technical drawings were stored
 The first steel piece we selected to make rod 1 was too hard, therefore difficult to machine threads so we selected a different rod that was machinable. During testing of the wood splitter, the slider began to bend due to tensile stress caused by the striking weight being brought down with force repeatedly. We overcame this by adding washers into the cavity in the slider to support it from below.
 
 <figure markdown="span">
-  ![Bent slider](assets/Picture6.jpg){ width="500" }
+  ![Bent slider](assets/Picture6.jpg){ width="300" }
   <figcaption>Deformed slider due to stresses greater than the yield strength of the metal</figcaption>
 </figure>
 
