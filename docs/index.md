@@ -20,7 +20,7 @@ in 3D modelling, technical drawing and machine part design. I am particularly in
 
 -   **02 · RC Excavator Hydraulic Pulley Lift Mechanism**
 
-    To be posted soon
+    Completed
 
     [View project](rc-excavator-hydraulic-pulley-lift-mechanism.md)
 
@@ -30,7 +30,7 @@ in 3D modelling, technical drawing and machine part design. I am particularly in
 
 -   **03 · Hydraulic Log Splitter Simulation**
 
-    Completed
+    To be posted soon
 
     [View project](hydraulic-log-splitter-simulation.md)
 
